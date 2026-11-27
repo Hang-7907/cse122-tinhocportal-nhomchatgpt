@@ -23,7 +23,7 @@ Tổng số màn hình thiết kế: **17 màn hình**, phân chia đầy đủ 
 ## 3. Vai trò Giảng viên (GV) - 5 màn hình
 
 | Mã MH | Tên màn hình | Mô tả chức năng & Thành phần giao diện chính | Người phụ trách |
-
+| :--- | :--- | :--- | :--- |
 | **GV-01** | Dashboard Giảng viên | Thống kê số lớp đang dạy, tổng số sinh viên, thông báo các bài thực hành mới nộp chưa chấm | [Phạm Thị Thảo Yến] |
 | **GV-02** | Quản lý lớp học phần | Tạo lớp học phần mới, cấp mã tham gia lớp, quản lý danh sách sinh viên (thêm/xóa/xuất Excel) | [Chìu Nguyễn Thị Hằng] |
 | **GV-03** | Quản lý học liệu | Giao diện thêm/sửa/xóa chương học, upload file slide bài giảng và gắn link video hướng dẫn | [Chìu Nguyễn Thị Hằng] |
@@ -33,7 +33,7 @@ Tổng số màn hình thiết kế: **17 màn hình**, phân chia đầy đủ 
 ## 4. Vai trò Quản trị viên (Admin) - 3 màn hình
 
 | Mã MH | Tên màn hình | Mô tả chức năng & Thành phần giao diện chính | Người phụ trách |
-
+| :--- | :--- | :--- | :--- |
 | **AD-01** | Dashboard Quản trị | Biểu đồ tổng quan số lượng tài khoản (SV/GV), số lớp hoạt động, lượt làm bài trắc nghiệm trong tuần | [Tạ Quỳnh Anh] |
 | **AD-02** | Quản lý người dùng | Bảng danh sách tài khoản, thanh tìm kiếm/lọc theo vai trò, nút thêm tài khoản, cấp quyền và khóa/mở khóa | [Phạm Thị Thảo Yến] |
 | **AD-03** | Quản lý học kỳ & Khung môn học | Cấu hình năm học, học kỳ hiện tại, quản lý danh mục các học phần chuẩn của môn Tin học đại cương | [Phạm Thị Thảo Yến] |
