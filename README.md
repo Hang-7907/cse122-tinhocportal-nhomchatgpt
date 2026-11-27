@@ -9,7 +9,7 @@
 ## 2. Danh sách thành viên (Nhóm ChatGPT - 3 thành viên)
 
 | STT | Họ và tên | Mã sinh viên | Vai trò phụ trách |
-
+| :--- | :--- | :--- | :--- |
 | 1 | [Tạ Quỳnh Anh] | [2551260986] | Nhóm trưởng / Frontend / UI-UX |
 | 2 | [Chìu Nguyễn Thị Hằng] | [2551261021] | Backend / Cơ sở dữ liệu |
 | 3 | [Phạm Thị Thảo Yến] | [2551261108] | Fullstack / Kiểm thử (Tester) / Tài liệu |
