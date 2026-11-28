@@ -5,6 +5,7 @@ Tổng số màn hình thiết kế: **17 màn hình**, phân chia đầy đủ 
 ## 1. Vai trò Khách (Guest) - 3 màn hình
 
 | Mã MH | Tên màn hình | Mô tả chức năng & Thành phần giao diện chính | Người phụ trách |
+| :--- | :--- | :--- | :--- |
 | **G-01** | Trang chủ (Landing Page) | Banner giới thiệu TinHocPortal, tổng quan 5 học phần Tin học đại cương, thống kê nổi bật, nút Đăng nhập/Đăng ký | [Tạ Quỳnh Anh] |
 | **G-02** | Đề cương & Tài liệu mẫu | Danh sách các chương học (Cơ bản, Word, Excel, PowerPoint), mục tiêu đầu ra và tài liệu đọc thử miễn phí | [Tạ Quỳnh Anh] |
 | **G-03** | Đăng nhập / Đăng ký | Form đăng nhập bằng Email/MSV, form đăng ký tài khoản mới và chức năng khôi phục mật khẩu | [Tạ Quỳnh Anh] |
