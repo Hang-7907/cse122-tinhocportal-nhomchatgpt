@@ -11,23 +11,35 @@
 * **SV2:** [Chìu Nguyễn Thị Hằng] - [2551261021]
 * **SV3:** [Phạm Thị Thảo Yến] - [2551261108]
 
-## 3. Cấu trúc thư mục dự kiến
+## 2. Thành viên & Phân công
+* **SV1:** [Họ và tên SV1] - Phụ trách Khách, Sinh viên (Học tập) & Hệ thống thiết kế/Điều hướng.
+* **SV2:** [Họ và tên SV2] - Phụ trách Quản trị viên, Sinh viên (Đánh giá) & JavaScript/Dữ liệu/Mock API.
+* **SV3:** [Họ và tên SV3] - Phụ trách Giảng viên & Responsive/Tích hợp/Đảm bảo chất lượng.
+
+## 3. Cấu trúc kho mã nguồn
 ```text
 cse122-tinhocportal-teamXX/
-├── index.html                  # Trang chủ giới thiệu hệ thống
-├── pages/                      # Chứa toàn bộ màn hình chức năng theo vai trò
+├── README.md
+├── index.html
+├── db.json                     # Mock API (JSON Server / MockAPI)
+├── docs/
+│   ├── project-proposal.md
+│   ├── screen-list.md
+│   ├── team-assignment.md
+│   └── ai-usage-report.md
+├── design/
+│   ├── figma-link.txt          # Link thiết kế Figma/Canva
+│   └── mockups/                # Ảnh chụp màn hình wireframe/mockup
+├── pages/                      # 24 tệp HTML chức năng theo vai trò
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   ├── data/
+│   └── software-mockups/       # Tài nguyên giao diện giả lập Word/Excel/PPT
 ├── css/
-│   ├── style.css               # CSS giao diện chính & Design System
-│   └── responsive.css          # CSS tương thích đa thiết bị
-├── js/                         # Xử lý logic, DOM, mô phỏng thao tác & Mock API
-├── data/
-│   └── db.json                 # Dữ liệu giả lập
-└── docs/                       # Tài liệu đặc tả dự án
-    ├── project-proposal.md
-    ├── team-assignment.md
-    └── screen-list.md
-```
-
-## 4. Liên kết quan trọng
-* **Thiết kế giao diện (Figma/Canva):** 
-* **Bảng quản lý công việc (LMS/Trello):**
+│   ├── style.css
+│   └── responsive.css
+└── js/
+    ├── main.js
+    ├── api.js
+    └── modules/
