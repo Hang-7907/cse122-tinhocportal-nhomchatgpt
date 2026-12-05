@@ -1,40 +1,32 @@
-BẢNG KIỂM KÊ DANH SÁCH MÀN HÌNH (SCREEN LIST)
+# Bảng kiểm kê màn hình hệ thống (Screen List)
 
-Tổng số màn hình thiết kế: **17 màn hình**, phân chia đầy đủ cho **4 vai trò** và giao cụ thể cho **3 thành viên**.
+## 1. Màn hình theo vai trò nghiệp vụ (11 màn hình)
 
-## 1. Vai trò Khách (Guest) - 3 màn hình
+| STT | Vai trò | Mục tiêu | Nhiệm vụ | Màn hình | Tệp | CRUD / Trạng thái | Người phụ trách |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Khách | Giới thiệu chương trình | Xem tổng quan chương trình Tin học đại cương | Tổng quan khóa | `pages/visitor-course-overview.html` | R | Tạ Quỳnh Anh |
+| 2 | Khách | Trải nghiệm bài thực hành mẫu | Xem một bài thực hành phần mềm mẫu | Bài thực hành mẫu | `pages/visitor-practice-preview.html` | R | Tạ Quỳnh Anh |
+| 3 | Sinh viên | Học lý thuyết | Học bài giảng theo chương | Xem bài giảng | `pages/student-lesson-view.html` | R (Đang tải / Rỗng) | Tạ Quỳnh Anh |
+| 4 | Sinh viên | Luyện thao tác phần mềm | Làm bài thực hành theo từng bước | Thực hành phần mềm | `pages/student-practice-do.html` | C/R/U (Thành công / Lỗi) | Tạ Quỳnh Anh |
+| 5 | Sinh viên | Tự kiểm tra năng lực | Làm trắc nghiệm theo chủ đề | Trắc nghiệm | `pages/student-quiz.html` | C/R (Hoàn thành) | Chìu Nguyễn Thị Hằng |
+| 6 | Sinh viên | Nộp bài và xem kết quả | Nộp bài thực hành, xem nhận xét | Kết quả nộp bài | `pages/student-submission-result.html` | R (Đang chờ / Bị từ chối) | Chìu Nguyễn Thị Hằng |
+| 7 | Giảng viên | Quản lý bài thực hành | Thêm/sửa bài thực hành phần mềm | Quản lý bài thực hành | `pages/teacher-practice-management.html` | C/R/U/D (Lưu trữ) | Phạm Thị Thảo Yến |
+| 8 | Giảng viên | Soạn bài giảng | Tạo bài giảng hướng dẫn thao tác | Soạn bài giảng | `pages/teacher-lesson-management.html` | C/R/U (Đang chờ) | Phạm Thị Thảo Yến |
+| 9 | Giảng viên | Chấm bài nộp | Chấm bài thực hành, phản hồi | Chấm bài | `pages/teacher-grading.html` | C/R/U (Bị từ chối) | Phạm Thị Thảo Yến |
+| 10 | Giảng viên | Đánh giá lớp | Xem báo cáo năng lực lớp | Phân tích năng lực | `pages/teacher-class-analytics.html` | R | Phạm Thị Thảo Yến |
+| 11 | Quản trị viên | Quản lý tài khoản | Thêm/cấm/sửa tài khoản, phân quyền | Quản lý người dùng | `pages/admin-user-management.html` | C/R/U/D (Vô hiệu hóa) | Chìu Nguyễn Thị Hằng |
+| 12 | Quản trị viên | Cấu hình chương trình | Cấu hình chương trình, danh mục phần mềm | Cấu hình khóa học | `pages/admin-curriculum-config.html` | C/R/U (Đã hủy / Lưu trữ) | Chìu Nguyễn Thị Hằng |
 
-| Mã MH | Tên màn hình | Mô tả chức năng & Thành phần giao diện chính | Người phụ trách |
-| :--- | :--- | :--- | :--- |
-| **G-01** | Trang chủ (Landing Page) | Banner giới thiệu TinHocPortal, tổng quan 5 học phần Tin học đại cương, thống kê nổi bật, nút Đăng nhập/Đăng ký | [Tạ Quỳnh Anh] |
-| **G-02** | Đề cương & Tài liệu mẫu | Danh sách các chương học (Cơ bản, Word, Excel, PowerPoint), mục tiêu đầu ra và tài liệu đọc thử miễn phí | [Tạ Quỳnh Anh] |
-| **G-03** | Đăng nhập / Đăng ký | Form đăng nhập bằng Email/MSV, form đăng ký tài khoản mới và chức năng khôi phục mật khẩu | [Tạ Quỳnh Anh] |
+## 2. Màn hình dùng chung (9 màn hình)
 
-## 2. Vai trò Sinh viên (SV) - 6 màn hình
-
-| Mã MH | Tên màn hình | Mô tả chức năng & Thành phần giao diện chính | Người phụ trách |
-| :--- | :--- | :--- | :--- |
-| **SV-01** | Dashboard Sinh viên | Thẻ các lớp học phần đang tham gia, danh sách bài tập/bài thi sắp hết hạn, biểu đồ tiến độ hoàn thành | [Tạ Quỳnh Anh] |
-| **SV-02** | Chi tiết lớp học & Bài giảng | Cây thư mục bài học theo chương, trình xem slide PDF, trình phát video hướng dẫn thực hành | [Chìu Nguyễn Thị Hằng] |
-| **SV-03** | Làm bài trắc nghiệm | Đồng hồ đếm ngược thời gian, bảng danh sách câu hỏi (đã làm/chưa làm), khu vực hiển thị câu hỏi & 4 đáp án | [Chìu Nguyễn Thị Hằng] |
-| **SV-04** | Kết quả & Chi tiết bài thi | Hiển thị tổng điểm, số câu đúng/sai, thời gian làm bài và xem lại đáp án đúng kèm giải thích | [Chìu Nguyễn Thị Hằng] |
-| **SV-05** | Nộp bài tập thực hành | Đề bài thực hành, tệp mẫu đính kèm, vùng kéo thả upload file (`.docx`, `.xlsx`, `.pptx`), khung nhận xét của GV | [Chìu Nguyễn Thị Hằng] |
-| **SV-06** | Bảng điểm cá nhân | Bảng tổng hợp điểm các bài trắc nghiệm, điểm thực hành, điểm chuyên cần và điểm tổng kết dự kiến | [Tạ Quỳnh Anh] |
-
-## 3. Vai trò Giảng viên (GV) - 5 màn hình
-
-| Mã MH | Tên màn hình | Mô tả chức năng & Thành phần giao diện chính | Người phụ trách |
-| :--- | :--- | :--- | :--- |
-| **GV-01** | Dashboard Giảng viên | Thống kê số lớp đang dạy, tổng số sinh viên, thông báo các bài thực hành mới nộp chưa chấm | [Phạm Thị Thảo Yến] |
-| **GV-02** | Quản lý lớp học phần | Tạo lớp học phần mới, cấp mã tham gia lớp, quản lý danh sách sinh viên (thêm/xóa/xuất Excel) | [Chìu Nguyễn Thị Hằng] |
-| **GV-03** | Quản lý học liệu | Giao diện thêm/sửa/xóa chương học, upload file slide bài giảng và gắn link video hướng dẫn | [Chìu Nguyễn Thị Hằng] |
-| **GV-04** | Ngân hàng câu hỏi & Đề thi | Bộ lọc câu hỏi theo chương, form thêm câu hỏi mới, công cụ tạo đề thi (chọn số câu, thời gian làm bài) | [Phạm Thị Thảo Yến] |
-| **GV-05** | Giao & Chấm bài thực hành | Form giao bài tập mới (đặt deadline), danh sách bài nộp của SV, nút tải file bài làm, ô nhập điểm & nhận xét | [Phạm Thị Thảo Yến] |
-
-## 4. Vai trò Quản trị viên (Admin) - 3 màn hình
-
-| Mã MH | Tên màn hình | Mô tả chức năng & Thành phần giao diện chính | Người phụ trách |
-| :--- | :--- | :--- | :--- |
-| **AD-01** | Dashboard Quản trị | Biểu đồ tổng quan số lượng tài khoản (SV/GV), số lớp hoạt động, lượt làm bài trắc nghiệm trong tuần | [Tạ Quỳnh Anh] |
-| **AD-02** | Quản lý người dùng | Bảng danh sách tài khoản, thanh tìm kiếm/lọc theo vai trò, nút thêm tài khoản, cấp quyền và khóa/mở khóa | [Phạm Thị Thảo Yến] |
-| **AD-03** | Quản lý học kỳ & Khung môn học | Cấu hình năm học, học kỳ hiện tại, quản lý danh mục các học phần chuẩn của môn Tin học đại cương | [Phạm Thị Thảo Yến] |
+| STT | Màn hình | Tệp | Mô tả chức năng | Người phụ trách |
+| :--- | :--- | :--- | :--- | :--- |
+| 13 | Trang chủ | `index.html` | Landing page giới thiệu TinHocPortal |  |
+| 14 | Đăng nhập | `pages/login.html` | Đăng nhập phân luồng theo 4 vai trò | Tạ Quỳnh Anh |
+| 15 | Đăng ký | `pages/register.html` | Tạo tài khoản sinh viên mới | Tạ Quỳnh Anh |
+| 16 | Quên mật khẩu | `pages/forgot-password.html` | Khôi phục mật khẩu qua email | Tạ Quỳnh Anh |
+| 17 | Hồ sơ cá nhân | `pages/profile.html` | Xem và cập nhật thông tin cá nhân | Chìu Nguyễn Thị Hằng |
+| 18 | Cài đặt | `pages/settings.html` | Cài đặt tài khoản và giao diện | Chìu Nguyễn Thị Hằng |
+| 19 | Thông báo | `pages/notifications.html` | Xem thông báo bài tập, chấm điểm | Phạm Thị Thảo Yến |
+| 20 | Lỗi phân quyền | `pages/403.html` | Thông báo không có quyền truy cập | Phạm Thị Thảo Yến |
+| 21 | Không tìm thấy trang | `pages/404.html` | Thông báo đường dẫn không tồn tại | Phạm Thị Thảo Yến |
