@@ -2,7 +2,7 @@
 
 ## 1. Giới thiệu dự án
 * **Học phần:** Phát triển ứng dụng Web cơ bản (CSE122)
-* **Nhóm thực hiện:** Nhóm 3 sinh viên (Team XX)
+* **Nhóm thực hiện:** Nhóm Chat GPT
 * **Tóm tắt sản phẩm:** TinHocPortal là sản phẩm Web Frontend (nguyên mẫu) hỗ trợ giảng viên dựng bài giảng, bài thực hành phần mềm, đề kiểm tra và hướng dẫn thao tác; đồng thời giúp sinh viên tiếp thu dễ hiểu qua bài thực hành mô phỏng thao tác từng bước, hướng dẫn trực quan, trắc nghiệm và bài tập nộp.
 * **Công nghệ sử dụng:** HTML5 ngữ nghĩa, CSS3 (Responsive), JavaScript (DOM), Mock API (JSON Server / MockAPI / LocalStorage).
 
