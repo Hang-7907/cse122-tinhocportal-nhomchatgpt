@@ -2,10 +2,15 @@ BẢNG PHÂN CÔNG CÔNG VIỆC NHÓM CHATGPT (MỐC 1)
 
 - Thời gian thực hiện: 27/11/2026 – 05/12/2026
 - Hạn nộp Mốc 1: 23:59 ngày 06/12/2026
+## 1. Quy tắc làm việc chung
+* **Quản lý mã nguồn:** Sử dụng nhánh `main` (ổn định), `dev` (tích hợp) và nhánh tính năng `feature/<ten-chuc-nang>` cho từng thành viên.
+* **Quy chuẩn Commit:** Tuân thủ Conventional Commits (`feat:`, `fix:`, `style:`, `docs:`).
+* **Tiêu chuẩn hoàn thành mỗi màn hình:** Bản mô phỏng Figma -> HTML ngữ nghĩa -> CSS + Responsive -> JS tương tác -> Dữ liệu Mock API -> Đủ trạng thái (Rỗng/Tải/Lỗi/Thành công) -> Video OBS giảng giải.
 
-| Thành viên | Vai trò chính | Danh sách công việc cụ thể tại Mốc 1 | Sản phẩm bàn giao | Hạn hoàn thành | Trạng thái |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| [Tạ Quỳnh Anh] | Nhóm trưởng / Frontend | - Khởi tạo repo GitHub (`main`, `dev`)<br>- Viết tài liệu tổng quan `README.md` và đề xuất dự án `project-proposal.md`<br>- Thiết kế giao diện Figma các màn hình: Trang chủ, Đề cương & Tài liệu mẫu, Đăng nhập/Đăng ký (Khách); Dashboard Sinh viên, Bảng điểm cá nhân (Sinh viên); Dashboard Quản trị (Admin) | Repo GitHub hoàn chỉnh + 6 màn hình Figma | 05/12/2026 | Hoàn thành |
-| [Chìu Nguyễn Thị Hằng] | Backend / Database | - Lập bảng kiểm kê danh sách màn hình `screen-list.md`<br>- Thiết kế giao diện Figma các màn hình: Chi tiết lớp học & Bài giảng, Làm bài trắc nghiệm, Kết quả bài thi, Nộp bài tập thực hành (Sinh viên); Quản lý lớp học phần, Quản lý học liệu (Giảng viên) | File `screen-list.md` + 6 màn hình Figma | 05/12/2026 | Hoàn thành |
-| [Phạm Thị Thảo Yến] | Fullstack / Tester | - Lập bảng phân công `team-assignment.md` & tạo thẻ giao việc trên LMS<br>- Thiết kế giao diện Figma các màn hình: Dashboard Giảng viên, Ngân hàng câu hỏi & Đề thi, Giao & Chấm bài thực hành (Giảng viên); Quản lý người dùng, Quản lý học kỳ & Khung môn học (Admin)<br>- Kiểm tra link Figma & nộp báo cáo Mốc 1 | File `team-assignment.md` + 5 màn hình Figma + Thẻ việc LMS | 05/12/2026 | Hoàn thành |
+## 2. Phân công chi tiết theo thành viên
 
+| Thành viên | Vai trò phụ trách | Danh sách màn hình đảm nhận | Trạng thái |
+| :--- | :--- | :--- | :--- |
+| **SV1:** [Tạ Quỳnh Anh] | Khách & Sinh viên (Học tập) | - Màn hình dùng chung (`index.html`, `login.html`, `register.html`, `forgot-password.html`)<br>- Tổng quan khóa (`visitor-course-overview.html`)<br>- Bài thực hành mẫu (`visitor-practice-preview.html`)<br>- Xem bài giảng (`student-lesson-view.html`)<br>- Thực hành phần mềm (`student-practice-do.html`) | Đang triển khai |
+| **SV2:** [Chìu Nguyễn Thị Hằng] | Sinh viên (Đánh giá) & Quản trị viên | - Màn hình dùng chung (`profile.html`, `settings.html`)<br>- Trắc nghiệm (`student-quiz.html`)<br>- Kết quả nộp bài (`student-submission-result.html`)<br>- Quản lý người dùng (`admin-user-management.html`)<br>- Cấu hình khóa học (`admin-curriculum-config.html`) | Đang triển khai |
+| **SV3:** [Phạm Thị Thảo Yến] | Giảng viên | - Màn hình dùng chung (`notifications.html`, `403.html`, `404.html`)<br>- Quản lý bài thực hành (`teacher-practice-management.html`)<br>- Soạn bài giảng (`teacher-lesson-management.html`)<br>- Chấm bài (`teacher-grading.html`)<br>- Phân tích năng lực (`teacher-class-analytics.html`) | Đang triển khai |
