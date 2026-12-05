@@ -1,26 +1,33 @@
 # TinHocPortal - Hệ thống hỗ trợ giảng dạy và học tập môn Tin học đại cương
 
-## 1. Giới thiệu chung
-**TinHocPortal** (Đề tài BTL-20) là ứng dụng web hỗ trợ giảng viên và sinh viên bậc Đại học trong quá trình giảng dạy, học tập, ôn luyện trắc nghiệm lý thuyết và nộp/chấm bài tập thực hành môn **Tin học đại cương**.
+## 1. Giới thiệu dự án
+* **Học phần:** Phát triển ứng dụng Web cơ bản (CSE122)
+* **Nhóm thực hiện:** Nhóm 3 sinh viên (Team XX)
+* **Tóm tắt sản phẩm:** TinHocPortal là sản phẩm Web Frontend (nguyên mẫu) hỗ trợ giảng viên dựng bài giảng, bài thực hành phần mềm, đề kiểm tra và hướng dẫn thao tác; đồng thời giúp sinh viên tiếp thu dễ hiểu qua bài thực hành mô phỏng thao tác từng bước, hướng dẫn trực quan, trắc nghiệm và bài tập nộp.
+* **Công nghệ sử dụng:** HTML5 ngữ nghĩa, CSS3 (Responsive), JavaScript (DOM), Mock API (JSON Server / MockAPI / LocalStorage).
 
-- **Kho mã nguồn:** https://github.com
-- **Nhánh phát triển:** `main` (sản phẩm ổn định), `dev` (tích hợp tính năng).
+## 2. Thành viên nhóm
+* **SV1:** [Tạ Quỳnh Anh] - [2551260986]
+* **SV2:** [Chìu Nguyễn Thị Hằng] - [2551261021]
+* **SV3:** [Phạm Thị Thảo Yến] - [2551261108]
 
-## 2. Danh sách thành viên (Nhóm ChatGPT - 3 thành viên)
-
-| STT | Họ và tên | Mã sinh viên | Vai trò phụ trách |
-| :--- | :--- | :--- | :--- |
-| 1 | [Tạ Quỳnh Anh] | [2551260986] | Nhóm trưởng / Frontend / UI-UX |
-| 2 | [Chìu Nguyễn Thị Hằng] | [2551261021] | Backend / Cơ sở dữ liệu |
-| 3 | [Phạm Thị Thảo Yến] | [2551261108] | Fullstack / Kiểm thử (Tester) / Tài liệu |
-
-## 3. Cấu trúc thư mục dự án (Mốc 1)
+## 3. Cấu trúc thư mục dự kiến
 ```text
-cse122-tinhocportal-nhomchatgpt/
-├── README.md                   # Tổng quan dự án và thông tin thành viên
-├── design/
-│   └── figma-link.txt          # Đường dẫn thiết kế giao diện Figma của nhóm
-└── docs/
-    ├── project-proposal.md     # Đề xuất dự án và phân tích nghiệp vụ
-    ├── team-assignment.md      # Bảng phân công nhiệm vụ chi tiết
-    └── screen-list.md          # Bảng kiểm kê 17 màn hình theo 4 vai trò
+cse122-tinhocportal-teamXX/
+├── index.html                  # Trang chủ giới thiệu hệ thống
+├── pages/                      # Chứa toàn bộ màn hình chức năng theo vai trò
+├── css/
+│   ├── style.css               # CSS giao diện chính & Design System
+│   └── responsive.css          # CSS tương thích đa thiết bị
+├── js/                         # Xử lý logic, DOM, mô phỏng thao tác & Mock API
+├── data/
+│   └── db.json                 # Dữ liệu giả lập
+└── docs/                       # Tài liệu đặc tả dự án
+    ├── project-proposal.md
+    ├── team-assignment.md
+    └── screen-list.md
+```
+
+## 4. Liên kết quan trọng
+* **Thiết kế giao diện (Figma/Canva):** 
+* **Bảng quản lý công việc (LMS/Trello):**
