@@ -11,12 +11,12 @@
 * **SV2:** [Chìu Nguyễn Thị Hằng] - [2551261021]
 * **SV3:** [Phạm Thị Thảo Yến] - [2551261108]
 
-## 2. Thành viên & Phân công
-* **SV1:** [Họ và tên SV1] - Phụ trách Khách, Sinh viên (Học tập) & Hệ thống thiết kế/Điều hướng.
-* **SV2:** [Họ và tên SV2] - Phụ trách Quản trị viên, Sinh viên (Đánh giá) & JavaScript/Dữ liệu/Mock API.
-* **SV3:** [Họ và tên SV3] - Phụ trách Giảng viên & Responsive/Tích hợp/Đảm bảo chất lượng.
+## 3. Thành viên & Phân công
+* **SV1:** [Tạ Quỳnh Anh] - Phụ trách Khách, Sinh viên (Học tập) & Hệ thống thiết kế/Điều hướng.
+* **SV2:** [Chìu Nguyễn Thị Hằng] - Phụ trách Quản trị viên, Sinh viên (Đánh giá) & JavaScript/Dữ liệu/Mock API.
+* **SV3:** [Phạm Thị Thảo Yến] - Phụ trách Giảng viên & Responsive/Tích hợp/Đảm bảo chất lượng.
 
-## 3. Cấu trúc kho mã nguồn
+## 4. Cấu trúc kho mã nguồn
 ```text
 cse122-tinhocportal-teamXX/
 ├── README.md
