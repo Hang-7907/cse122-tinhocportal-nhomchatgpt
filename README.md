@@ -17,6 +17,12 @@
 * **SV3:** [Phạm Thị Thảo Yến] - Phụ trách Giảng viên & Responsive/Tích hợp/Đảm bảo chất lượng.
 
 ## 4. Cấu trúc kho mã nguồn
+Link thiết kế giao diện (Figma / Canva) - Dự án TinHocPortal:
+https://www.figma.com/design/pBSXFeZBr1yxlYdpe0ohPm/TinHocPortal---nhomchatgpt?node-id=0-1&t=U6pvUBVGEnnaWnHA-1
+
+Trạng thái quyền truy cập: Công khai (Anyone with the link can view)
+Danh sách màn hình thiết kế: Khách (Guest), Sinh viên (Student), Giảng viên (Lecturer), Quản trị viên (Admin).
+
 ```text
 cse122-tinhocportal-teamXX/
 ├── README.md
@@ -43,8 +49,3 @@ cse122-tinhocportal-teamXX/
     ├── main.js
     ├── api.js
     └── modules/
-Link thiết kế giao diện (Figma / Canva) - Dự án TinHocPortal:
-https://www.figma.com/design/pBSXFeZBr1yxlYdpe0ohPm/TinHocPortal---nhomchatgpt?node-id=0-1&t=U6pvUBVGEnnaWnHA-1
-
-Trạng thái quyền truy cập: Công khai (Anyone with the link can view)
-Danh sách màn hình thiết kế: Khách (Guest), Sinh viên (Student), Giảng viên (Lecturer), Quản trị viên (Admin).
