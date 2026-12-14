@@ -3,7 +3,7 @@
 > **Dự án:** TinHocPortal – Hệ thống hỗ trợ giảng dạy và học tập môn Tin học đại cương  
 > **Học phần:** Phát triển ứng dụng Web cơ bản (CSE122)  
 > **Kho mã nguồn:** `cse122-tinhocportal-nhomchatgpt`  
-> **Phân công đều 25 màn hình cho 3 thành viên (8 – 9 – 8 màn hình):**  
+> **Phân công 25 màn hình cho 3 thành viên (8 – 9 – 8 màn hình):**  
 > - **SV1 – Tạ Quỳnh Anh (8 màn hình):** 3 màn hình Khách + 3 màn hình Sinh viên (học & thực hành) + 2 màn hình Xác thực (`login`, `register`)  
 > - **SV2 – Chìu Nguyễn Thị Hằng (9 màn hình):** 2 màn hình Sinh viên (trắc nghiệm, nộp bài) + 3 màn hình Quản trị viên + 4 màn hình Dùng chung (`forgot-password`, `profile`, `settings`, `notifications`)  
 > - **SV3 – Phạm Thị Thảo Yến (8 màn hình):** 5 màn hình Giảng viên + 3 màn hình Hệ thống & Công khai (`index`, `403`, `404`)  
