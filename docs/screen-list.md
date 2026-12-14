@@ -100,7 +100,7 @@ Mỗi màn hình khi triển khai HTML/CSS/JS cần thể hiện rõ các trạn
 | Cách truyền đạt | Màn hình áp dụng | Mô tả triển khai trên giao diện |
 | :--- | :--- | :--- |
 | **1. Mô phỏng thao tác phần mềm từng bước** | `pages/student-practice-do.html` | Mock-up giao diện Word/Excel/PowerPoint bằng HTML/CSS, tô sáng vùng menu cần bấm theo từng bước, tick hoàn thành và kiểm tra kết quả. |
-| **2. Hoạt ảnh hướng dẫn menu & phím tắt** | `pages/student-lesson-view.html` | Hiệu ứng vòng phóng to vùng ribbon/menu trên ảnh giao diện phần mềm kèm badge tổ hợp phím tắt (ví dụ: `Ctrl + B`, `Alt + =`). |
+| **2. Hoạt ảnh hướng dẫn menu & phím tắt** | `pages/student-lesson-view.html` | Hiệu ứng vòng phóng to vùng ribbon/menu trên ảnh giao diện phần mềm kèm badge tổ hợp phím tắt. |
 | **3. Trắc nghiệm nhanh kèm giải thích** | `pages/student-quiz.html` | Khi chọn đáp án sai hoặc nộp bài, hiển thị giải thích chi tiết lỗi thường gặp và gợi ý xem lại bài giảng tương ứng. |
 | **4. Sơ đồ tư duy chương trình học** | `pages/student-dashboard.html` | Sơ đồ nhánh trực quan 5 mảng kiến thức (Tin văn phòng, Hệ điều hành, Mạng, An toàn thông tin, Tư duy thuật toán) gắn với thanh tiến độ. |
 
