@@ -21,10 +21,10 @@
 
 | STT | Màn hình | Tệp | Mô tả chức năng | Người phụ trách |
 | :--- | :--- | :--- | :--- | :--- |
-| 13 | Trang chủ | `index.html` | Landing page giới thiệu TinHocPortal |  |
+| 13 | Trang chủ | `index.html` | Landing page giới thiệu TinHocPortal |Tạ Quỳnh Anh  |
 | 14 | Đăng nhập | `pages/login.html` | Đăng nhập phân luồng theo 4 vai trò | Tạ Quỳnh Anh |
 | 15 | Đăng ký | `pages/register.html` | Tạo tài khoản sinh viên mới | Tạ Quỳnh Anh |
-| 16 | Quên mật khẩu | `pages/forgot-password.html` | Khôi phục mật khẩu qua email | Tạ Quỳnh Anh |
+| 16 | Quên mật khẩu | `pages/forgot-password.html` | Khôi phục mật khẩu qua email | Chìu Nguyễn Thị Hằng |
 | 17 | Hồ sơ cá nhân | `pages/profile.html` | Xem và cập nhật thông tin cá nhân | Chìu Nguyễn Thị Hằng |
 | 18 | Cài đặt | `pages/settings.html` | Cài đặt tài khoản và giao diện | Chìu Nguyễn Thị Hằng |
 | 19 | Thông báo | `pages/notifications.html` | Xem thông báo bài tập, chấm điểm | Phạm Thị Thảo Yến |
